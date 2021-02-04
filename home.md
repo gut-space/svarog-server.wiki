@@ -1,7 +1,3 @@
-# Our first image from space!
-![out](/uploads/f013cd77b9a08d89d199486690e2fe21/out.png)
-
-
 # satnog-gdn project homepage
 
 - [Frequencies](Frequencies) - page about frequencies used by some sats. Should be useful in band and LNA selection.
@@ -12,10 +8,6 @@
 - Automation
 - [old page](webui)
 - [content server design](server-design) - the early website that we hacked in hurry is no longer adequate. We want to design a better one that could evolve over time to address current and future needs.
-
-## Project progress
-
-See [the board](https://gitlab.klub.com.pl:30000/astro/satnog-gdn/boards).
 
 ## Bibliography
 1. https://satnogs.org/
