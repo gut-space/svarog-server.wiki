@@ -12,6 +12,7 @@
 - Temporary antenna: [V dipole setup](https://www.rtl-sdr.com/simple-noaameteor-weather-satellite-antenna-137-mhz-v-dipole/)
 - Ultimate omni (v2) antenna: [WiMo TA-1](https://www.wimo.com/en/ta-1)
 - [Directional antenna](https://github.com/gut-space/aquarius/wiki/directional-antenna) - a project for a new antenna, kicked off in Feb. 2021
+- [SPID rotor by RF hamdesign](spx-02-rotor) - details related to setting up rotor under Linux
 
 ## Bibliography
 1. https://satnogs.org/
