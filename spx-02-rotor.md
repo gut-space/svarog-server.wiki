@@ -127,6 +127,11 @@ In my case it was `/dev/ttyUSB0`. To communicate with the controller, you can us
 
 If you have a different model, use `rotctl -l` to find out if your controller is supported or not.
 
-Here's something I tried:
+**IMPORTANT**: To enable USB control mode, make sure the controller is in emulation. Mode. Keep pressing `F` button until it displays `A` on the first display. Then you're all set!
 
-`rotctl -m 901 -r /dev/ttyUSB0 \get_pos`
+Use this command to get the rotor position: 
+```
+$ rotctl -m 901  -r /dev/ttyUSB0 p
+6.000000
+48.000000
+```
