@@ -22,3 +22,9 @@ I found out a nice workaround for this. There's a dedicated tool `rtl_biast` tha
 $ rtl_biast -b 1
 $ rtl_biast -b 0
 ```
+
+## AirSpy Mini
+
+AirSpy Mini also has support for Bias-T. The easiest way to use is to use SDRSharp on Windows. There's simply a checkbox you click. This is very educational, as it instantly shows the impact of the amplifier on the signal.
+
+On Linux, the GQRX has bias-T support, but it's a bit hidden. When configuring the device (File->I/O Devices), there's a field called Device string, which should have something similar to `airspy=0`, which means to use the airspy number 0 in your system. If you have several airspys, the next one will be `airspy=1`, third would be `airspy=2` etc. You need to tweak it to say `airspy=0,bias=1`.
