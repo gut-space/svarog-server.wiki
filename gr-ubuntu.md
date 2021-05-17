@@ -1,4 +1,4 @@
-# GNU Radio + Ubuntu 20.04
+# GNU Radio + Ubuntu 20.10
 
 This page contains random notes of @tomaszmrugalski's attempt to run GNU Radio with the aim to possibly integrate it with Svarog.
 
