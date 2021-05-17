@@ -8,7 +8,7 @@ This page contains random notes of @tomaszmrugalski's attempt to run GNU Radio w
 
 - contribution opportunity: when compiling [gr-soapy](https://gitlab.com/librespacefoundation/gr-soapy) on Ubuntu 20.10, there were many C++/Doxygen compilation warnings.
 
-## Installation order:
+## Soapy Installation on Ubuntu
 
 1. soapy (https://gitlab.com/librespacefoundation/gr-soapy)
 2. soapySDR (https://github.com/pothosware/SoapySDR)
@@ -48,6 +48,46 @@ Note the missing modules path. We'll get there in a minute.
 3. If using RTL-SDR, install https://github.com/pothosware/SoapyRTLSDR
 4. If using AirSpy, install https://github.com/pothosware/SoapyAirspy
   - requires libairspy (`sudo apt install libairspy-dev`)
+
+Once those are installed, the `SoapySDRUtil` reports the hardware-specific modules are available:
+```
+$ SoapySDRUtil --info
+######################################################
+##     Soapy SDR -- the SDR abstraction library     ##
+######################################################
+
+Lib Version: v0.8.0-g3fa5ef74
+API Version: v0.8.0
+ABI Version: v0.8
+Install root: /usr/local
+Search path:  /usr/local/lib/SoapySDR/modules0.8
+Module found: /usr/local/lib/SoapySDR/modules0.8/libairspySupport.so (0.1.2-10d697b)
+Module found: /usr/local/lib/SoapySDR/modules0.8/librtlsdrSupport.so (0.3.2-53ee8f4)
+Available factories... airspy, rtlsdr
+Available converters...
+ -  CF32 -> [CF32, CS16, CS8, CU16, CU8]
+ -  CS16 -> [CF32, CS16, CS8, CU16, CU8]
+ -  CS32 -> [CS32]
+ -   CS8 -> [CF32, CS16, CS8, CU16, CU8]
+ -  CU16 -> [CF32, CS16, CS8]
+ -   CU8 -> [CF32, CS16, CS8]
+ -   F32 -> [F32, S16, S8, U16, U8]
+ -   S16 -> [F32, S16, S8, U16, U8]
+ -   S32 -> [S32]
+ -    S8 -> [F32, S16, S8, U16, U8]
+ -   U16 -> [F32, S16, S8]
+ -    U8 -> [F32, S16, S8]
+```
+
+## Soapy Installation on Raspbian
+
+This is much easier. Configure the [APT source for Raspbian 10](https://software.opensuse.org/download.html?project=home%3Alibrespace%3Asatnogs&package=satnogs-flowgraphs), then:
+
+```
+sudo apt install soapysdr-tools soapysdr0.7-module-rtlsdr soapysdr0.7-module-airspy:armhf
+```
+
+## Other steps
 
 5. gr-satellites (https://github.com/daniestevez/gr-satellites/releases/tag/v3.8.0) - note the latest version (4.1.0) requires GR 3.9, which is newer than the commonly available 3.8. For the GR 3.8, the project releases older branch. As of May 2021, that's gr-satellites 3.8.0.
 
