@@ -15,6 +15,10 @@
 - [SPX-02 rotor by RF hamdesign (SPID)](spx-02-rotor) - details related to setting up rotor under Linux
 - [Nooelec SAW+ NOAA](nooelec-saw-noaa-lna) - Band-pass filter + LNA (Low-Noise Aplifier), made by Nooelec, tuned for NOAA (137MHz) reception
 
+## Software
+
+- [GNU Radio on Ubuntu](gr-ubuntu)
+
 ## Bibliography
 1. https://satnogs.org/
 1. http://perunrockets.net/posluchajmy-satelitow.html - PERUN rockets built a ground station
