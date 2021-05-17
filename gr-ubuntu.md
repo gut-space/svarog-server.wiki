@@ -11,4 +11,43 @@ This page contains random notes of @tomaszmrugalski's attempt to run GNU Radio w
 ## Installation order:
 
 1. soapy (https://gitlab.com/librespacefoundation/gr-soapy)
-2. gr-satellites (https://github.com/daniestevez/gr-satellites/releases/tag/v3.8.0) - note the latest version (4.1.0) requires GR 3.9, which is newer than the commonly available 3.8. For the GR 3.8, the project releases older branch. As of May 2021, that's gr-satellites 3.8.0.
+2. soapySDR (https://github.com/pothosware/SoapySDR)
+
+After installation, the `SoapySDRUtil --info` becomes available. It reports the following:
+
+```
+$ SoapySDRUtil --info
+######################################################
+##     Soapy SDR -- the SDR abstraction library     ##
+######################################################
+
+Lib Version: v0.8.0-g3fa5ef74
+API Version: v0.8.0
+ABI Version: v0.8
+Install root: /usr/local
+Search path:  /usr/local/lib/SoapySDR/modules0.8 (missing)
+No modules found!
+Available factories... No factories found!
+Available converters...
+ -  CF32 -> [CF32, CS16, CS8, CU16, CU8]
+ -  CS16 -> [CF32, CS16, CS8, CU16, CU8]
+ -  CS32 -> [CS32]
+ -   CS8 -> [CF32, CS16, CS8, CU16, CU8]
+ -  CU16 -> [CF32, CS16, CS8]
+ -   CU8 -> [CF32, CS16, CS8]
+ -   F32 -> [F32, S16, S8, U16, U8]
+ -   S16 -> [F32, S16, S8, U16, U8]
+ -   S32 -> [S32]
+ -    S8 -> [F32, S16, S8, U16, U8]
+ -   U16 -> [F32, S16, S8]
+ -    U8 -> [F32, S16, S8]
+```
+
+Note the missing modules path. We'll get there in a minute.
+
+3. If using RTL-SDR, install https://github.com/pothosware/SoapyRTLSDR
+4. If using AirSpy, install https://github.com/pothosware/SoapyAirspy
+  - requires libairspy (`sudo apt install libairspy-dev`)
+
+5. gr-satellites (https://github.com/daniestevez/gr-satellites/releases/tag/v3.8.0) - note the latest version (4.1.0) requires GR 3.9, which is newer than the commonly available 3.8. For the GR 3.8, the project releases older branch. As of May 2021, that's gr-satellites 3.8.0.
+
