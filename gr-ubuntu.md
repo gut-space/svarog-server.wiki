@@ -89,7 +89,7 @@ sudo apt install soapysdr-tools soapysdr0.7-module-rtlsdr soapysdr0.7-module-air
 
 ## GNU Radio install on Ubuntu
 
-TBD
+GR 3.8 is included in the default Ubuntu 20.10. Simple `sudo apt install gnuradio` will do the trick.
 
 ## GNU Radio install on Raspbian
 
@@ -99,6 +99,8 @@ Make sure you have librespace:satnogs sources configured in APT, as explain abov
 sudo apt update
 sudo apt install gnuradio gr-soapy gr-satnogs satnogs-flowgraphs
 ```
+
+This will install the GR itself (`gnuradio`), the Soapy module for GR (`gr-soapy`), Satnogs specific modules for GR, e.g. doppler correction, LRPT decoder or APT sink (`gr-satnogs`) and flowgraphs that take use of many of the installed modules (`satnogs-flowgraphs`).
 
 ## GR-satellites
 
