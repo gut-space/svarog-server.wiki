@@ -87,7 +87,21 @@ This is much easier. Configure the [APT source for Raspbian 10](https://software
 sudo apt install soapysdr-tools soapysdr0.7-module-rtlsdr soapysdr0.7-module-airspy:armhf
 ```
 
-## Other steps
+## GNU Radio install on Ubuntu
+
+TBD
+
+## GNU Radio install on Raspbian
+
+Make sure you have librespace:satnogs sources configured in APT, as explain above. Then do the following:
+
+```shell
+sudo apt update
+sudo apt install gnuradio gr-soapy gr-satnogs satnogs-flowgraphs
+```
+
+## GR-satellites
 
 5. gr-satellites (https://github.com/daniestevez/gr-satellites/releases/tag/v3.8.0) - note the latest version (4.1.0) requires GR 3.9, which is newer than the commonly available 3.8. For the GR 3.8, the project releases older branch. As of May 2021, that's gr-satellites 3.8.0.
 
+Swig is necessary for gr-satellites.
