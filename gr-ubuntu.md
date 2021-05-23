@@ -226,6 +226,6 @@ Some parameters are mostly fixed:
 
 Others will require some tuning:
 
-- `gain 49` - for RTL-SDR, the maximum is 49.6.
-- `bw 41000` - bandwidth 41000 Hz. 
+- `gain 49` - for RTL-SDR, the maximum is 49.6, for airspy max is 45.
+- `bw 41000` - bandwidth 41000 Hz, according to [US Radio guy](http://usradioguy.com/noaa-apt-reception/), or 34000 Hz, according to [wikipedia](https://en.wikipedia.org/wiki/Automatic_picture_transmission#Broadcast_signal). Wider bandwidth is more forgiving for Doppler correction and SDR radio freq setting imperfections. However, too wide bandwidth will also amplify noise.
 - `samp-rate-rx` - this is samples per second, this is device specific. Some devices (e.g. RTL-SDR) support only certain number of samples per sec. RTL seems to work well with 2048000 samples/sec
