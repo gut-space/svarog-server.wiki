@@ -213,7 +213,11 @@ There are source flows (*.grc files) available in the [satnogs-flowgraphs](https
 In our experiments, we tried the following:
 
 ```
-./satnogs_noaa_apt_decoder.py --soapy-rx-device driver=rtlsdr --rx-freq 137.1M --decoded-data-file-path=/home/pi/observations/satnogs/decoded.png --samp-rate-rx=2048000 --antenna RX --gain 49 --bw 41000 --waterfall-file-path=/home/pi/observations/satnogs/waterfall --file-path=/home/pi/observations/recording.wav
+./satnogs_noaa_apt_decoder.py --soapy-rx-device="driver=airspy" --rx-freq 137.9125M
+  --antenna RX --gain 45 --bw 41000 --samp-rate-rx=3000000
+  --decoded-data-file-path=/home/pi/observations/satnogs/decoded.png 
+  --waterfall-file-path=/home/pi/observations/satnogs/waterfall
+  --file-path=/home/pi/observations/recording.wav
 ```
 
 Some parameters are mostly fixed:
@@ -228,4 +232,4 @@ Others will require some tuning:
 
 - `gain 49` - for RTL-SDR, the maximum is 49.6, for airspy max is 45.
 - `bw 41000` - bandwidth 41000 Hz, according to [US Radio guy](http://usradioguy.com/noaa-apt-reception/), or 34000 Hz, according to [wikipedia](https://en.wikipedia.org/wiki/Automatic_picture_transmission#Broadcast_signal). Wider bandwidth is more forgiving for Doppler correction and SDR radio freq setting imperfections. However, too wide bandwidth will also amplify noise.
-- `samp-rate-rx` - this is samples per second, this is device specific. Some devices (e.g. RTL-SDR) support only certain number of samples per sec. RTL seems to work well with 2048000 samples/sec
+- `samp-rate-rx` - this is samples per second, this is device specific. Some devices (e.g. RTL-SDR) support only certain number of samples per sec. RTL seems to work well with 2048000 samples/s, for airspy it's 3000000 samples/s.
