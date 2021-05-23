@@ -221,7 +221,7 @@ Some parameters are mostly fixed:
 - `rx-freq` - obviously this is sat specific, expressed in Hz. Possible to use SI prefix, e.g. 137.1M
 - `antenna RX` - more advanced SDRs have multiple antennas, including TX. We use RX only
 - `--decoded-data-file-path` - this specifies where the output image file will be stored, format: PNG.
-- `--waterfall-file-path` - this specifies where the waterfall data will be stored, format unknown.
+- `--waterfall-file-path` - this specifies where the waterfall data will be stored, format unknown, [python decoder](https://gitlab.com/librespacefoundation/satnogs/satnogs-client/-/blob/master/satnogsclient/waterfall.py).
 - `--file-path` - this specifies where the APT signal recorded as audio will be stored, format: WAV.
 
 Others will require some tuning:
