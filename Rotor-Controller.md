@@ -5,7 +5,7 @@ Here's a proposed design for the OrbTracker
 ## Requirements
 
 * The tool must be command-line.
-* The tool must take minimal parameters: AOS, LOS, sat-name. Remaining parameters (IP address, port of the rotcltd, rotor limits, in the future also rotor conflicts) should be stored in a config file that's shared between all executions.
+* The tool must take minimal parameters: AOS, LOS, TLE. Remaining parameters (IP address, port of the rotcltd, rotor limits, in the future also rotor conflicts) should be stored in a config file that's shared between all executions.
 * The tool will send commands to `rotctld`, which will perform the actual rotation operations.
 
 ## Design
