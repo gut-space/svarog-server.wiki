@@ -9,9 +9,9 @@
 
 # Hardware
 
-- Temporary antenna: [V dipole setup](https://www.rtl-sdr.com/simple-noaameteor-weather-satellite-antenna-137-mhz-v-dipole/)
+- Temporary antenna (v1): [V dipole setup](https://www.rtl-sdr.com/simple-noaameteor-weather-satellite-antenna-137-mhz-v-dipole/)
 - Ultimate omni (v2) antenna: [WiMo TA-1](https://www.wimo.com/en/ta-1)
-- [Directional antenna](https://github.com/gut-space/aquarius/wiki/directional-antenna) - a project for a new antenna, kicked off in Feb. 2021
+- [Directional antenna (v3)](https://github.com/gut-space/svarog/wiki/directional-antenna) - a project for a new antenna, kicked off in Feb. 2021
 - [SPX-02 rotor by RF hamdesign (SPID)](spx-02-rotor) - details related to setting up rotor under Linux
 - [Nooelec SAW+ NOAA](nooelec-saw-noaa-lna) - Band-pass filter + LNA (Low-Noise Aplifier), made by Nooelec, tuned for NOAA (137MHz) reception
 
