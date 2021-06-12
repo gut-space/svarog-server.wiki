@@ -23,7 +23,8 @@ Exit criteria are (whichever comes first):
   - the next rotor movement would move it into conflict area
   - the next rotor movement would move it past the limits
 
-During the operation, 3 sets of positions are written to a CSV file:
+During the operation, 4 entries are written to a CSV file:
+  - time
   - calculated sat position
   - rotor position after each command
   - actual rotor position read from the rotor
