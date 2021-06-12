@@ -1,5 +1,7 @@
 # Basics
 
+**OUTDATED**: this page is very old. There still may be some useful information here, but the newer (2021) page about GNU Radio is [here](https://github.com/gut-space/svarog/wiki/gr-ubuntu).
+
 Required packages:
 
 * rtl-sdr
