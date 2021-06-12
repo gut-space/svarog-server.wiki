@@ -40,10 +40,10 @@ The predictions will use code similar to what is done in `_calculate_series` in 
 **Q2**: How should the TLE data be handled?
 
 OPTION 1:
-* TLE parameters are specified from the command line. Pro: no initial setup required. Con: more complicated usage.
+* ~~TLE parameters are specified from the command line. Pro: no initial setup required. Con: more complicated usage.~~
 
 OPTION 2:
-* sat name is specified from the command line, the TLE parameters are stored in a catalog file that has many TLE data. This approach is slightly more complex in the sense that it requires some prior setup, but is much easier to use after the initial setup is done. Also, we can use [existing mechanism](https://github.com/gut-space/svarog/blob/master/station/orbitdb.py) for updating the catalog.
+* ~~sat name is specified from the command line, the TLE parameters are stored in a catalog file that has many TLE data. This approach is slightly more complex in the sense that it requires some prior setup, but is much easier to use after the initial setup is done. Also, we can use [existing mechanism](https://github.com/gut-space/svarog/blob/master/station/orbitdb.py) for updating the catalog.~~
 
 OPTION 3:
 * We should use TLE. The rotor controller is hardware-related, which means that it is hard to test. It should be as simple as possible. Downloading orbital data from the network may complicate debugging. But I understand that a tool with the functionality: "set the rotor to satellite specified by name and track to LOS" will be nice. I think that it may be an add-on to the core control code implemented as part of station CLI or a separate script.
