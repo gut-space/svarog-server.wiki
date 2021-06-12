@@ -16,6 +16,7 @@
 ## Software
 
 - [GNU Radio on Ubuntu](gr-ubuntu)
+- [Rotor Controller software](https://github.com/gut-space/svarog/wiki/Rotor-Controller)
 
 ## Bibliography
 1. https://satnogs.org/
