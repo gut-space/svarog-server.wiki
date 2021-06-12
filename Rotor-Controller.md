@@ -5,12 +5,12 @@ Here's a proposed design for the OrbTracker
 ## Requirements
 
 * The tool must be command-line.
-* The tool must take minimal parameters: AOS, LOS, TLE. Remaining parameters (IP address, port of the rotcltd, rotor limits, in the future also rotor conflicts) should be stored in a config file that's shared between all executions.
+* The tool must take minimal parameters: AOS, LOS, TLE. The remaining parameters (IP address, port of the rotcltd, rotor limits, in the future also rotor conflicts) should be stored in a config file that's shared between all executions.
 * The tool will send commands to `rotctld`, which will perform the actual rotation operations.
 
 ## Design
 
-If started before AOS, the tool will sleep till shortly before AOS, so there is time to move antenna to the direction expected at AOS.
+If started before AOS, the tool will sleep till shortly before AOS, so there is time to move the antenna to the direction expected at AOS.
 
 After AOS, it will be doing the following things in loop until exit conditions are met:
   - move rotor to the position in the middle of interval
@@ -49,5 +49,5 @@ OPTION 3:
 * We should use TLE. The rotor controller is hardware-related, which means that it is hard to test. It should be as simple as possible. Downloading orbital data from the network may complicate debugging. But I understand that a tool with the functionality: "set the rotor to satellite specified by name and track to LOS" will be nice. I think that it may be an add-on to the core control code implemented as part of station CLI or a separate script.
 * There should be two components:
   - Core. It accepts AOS, LOS, TLE (+ rotor-specific parameters) and sends commands to `rotctld`. It should be combined from three main functions. First uses AOS, LOS, TLE and returns a list of time, azimuth, and elevation tuples. Second uses this list and returns a list of time and `rotctld` arguments tuples. Last uses returned list and pass the arguments to `rotctld` in specific moments.
-  - Utils. This component is intended for easy control rotor in manual receptions. For example, it may to contains a function for start tracing a satellite by the provided name. Probably, utils shouldn't be used by station code, but only by humans.
+  - Utils. This component is intended for easy control rotor in manual receptions. For example, it may to contains a function for start tracing a satellite by the provided name. Probably, utils shouldn't be used by station code, but only by humans. Maybe it will be useful to allow call the utils using the station CLI.
 
