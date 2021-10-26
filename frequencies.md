@@ -8,7 +8,7 @@ This page serves as a scratchpad for notes about frequencies.
 - Many antenna types: V dipole, crossed-dipole, QFH, Eggbeater, Yagi, X-Quad (double yagi)
 - [NOAA-15](https://db.satnogs.org/satellite/25338/), NOAA-18 and NOAA-19
 - METEOR M2-2
-- [ISS](https://db.satnogs.org/satellite/25544/) uses tons of different frequencies between 120 and 145MHz.
+- [ISS](https://db.satnogs.org/satellite/25544#transmitters) 145.825MHz, 144.490MHz, 145.200MHz, 145.480MHz, 143.625MHz, 130.167MHz, ...
 - ACARS (airplane transmissions, 135MHz)
 - [Światowid](https://db.satnogs.org/satellite/44426/) 145MHz
 
@@ -17,6 +17,8 @@ This page serves as a scratchpad for notes about frequencies.
 - Antennas: Helix, Yagi or X-Quad
 - most sats operate on 435 or 437MHz. Literally hundreds. Go to [satnogs db](https://db.satnogs.org/transmitters#spectrum) and scroll to 435MHz.
 - [KRAKSAT](https://db.satnogs.org/satellite/44427/) 435MHz [Broken]
+- [ISS](https://db.satnogs.org/satellite/25544#transmitters) 437.8MHz, 437.550MHz, 437.023MHz, 437.050MHz, 400.500MHz, 468.1MHz, 630.128MHz, 632MHz
+
 
 ## [L-Band](https://en.wikipedia.org/wiki/L_band) (mainly 1698-1708MHz)
 
@@ -32,6 +34,7 @@ This page serves as a scratchpad for notes about frequencies.
 ## S-Band (2-4GHz)
 
 - Antennas: helix or parabolic
+- [ISS](https://db.satnogs.org/satellite/25544#transmitters) 2265MHz
 - [ORSTED](https://db.satnogs.org/satellite/25635/): 2114, 2215MHz.
 
 ## Higher
