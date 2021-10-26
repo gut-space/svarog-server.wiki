@@ -3,7 +3,7 @@ This page serves as a scratchpad for notes about frequencies.
 - [spectrum on satnogs](https://db.satnogs.org/transmitters#spectrum)
 - [sheet on google docs with selected sats](https://docs.google.com/spreadsheets/d/17BL5PEo0wWX8x-02I8Jhugr450GjDbdKr5YYK-m711o/edit?usp=sharing)
 
-## VHF (mainly 137-145MHz)
+## [VHF](https://en.wikipedia.org/wiki/Very_high_frequency) (mainly 137-145MHz)
 
 - Many antenna types: V dipole, crossed-dipole, QFH, Eggbeater, Yagi, X-Quad (double yagi)
 - [NOAA-15](https://db.satnogs.org/satellite/25338/), NOAA-18 and NOAA-19
@@ -12,7 +12,7 @@ This page serves as a scratchpad for notes about frequencies.
 - ACARS (airplane transmissions, 135MHz)
 - [Światowid](https://db.satnogs.org/satellite/44426/) 145MHz
 
-## UHF (mainly 435-438MHz)
+## [UHF](https://en.wikipedia.org/wiki/Ultra_high_frequency) (mainly 435-438MHz)
 
 - Antennas: Helix, Yagi or X-Quad
 - most sats operate on 435 or 437MHz. Literally hundreds. Go to [satnogs db](https://db.satnogs.org/transmitters#spectrum) and scroll to 435MHz.
