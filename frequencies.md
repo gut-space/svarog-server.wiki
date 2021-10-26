@@ -15,9 +15,9 @@ This page serves as a scratchpad for notes about frequencies.
 - GNSS (GPS, Galileo, GLONASS, BeiDou) sats
 - Iridium phones (1616, 1626MHz)
 - Inmarsat phones (1525, 1646MHz)
-- HRPT (NOAA9, NOAA 15, NOAA 18, NOAA 19, METEOR M-2)
-- AHRPT (FENGYUN 3C, METOP-A, METOP-B, METOP-C, METEOR M-2-2, FENGYUN 3A, FENGYUN 3B, 
-- Electro-L3, ANGELS
+- HRPT (NOAA9, NOAA 15, NOAA 18, NOAA 19, METEOR M-2) (1698-1708MHz)
+- AHRPT (FENGYUN 3C, METOP-A, METOP-B, METOP-C, METEOR M-2-2, FENGYUN 3A, FENGYUN 3B) (1698-1708MHz)
+- Electro-L3, ANGELS (1698-1708MHz)
 
 ## Higher
 
