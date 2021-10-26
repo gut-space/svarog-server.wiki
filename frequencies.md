@@ -8,7 +8,7 @@ This page serves as a scratchpad for notes about frequencies.
 
 ## UHF (mainly 435-438MHz)
 
-- most operate on 435 or 437MHz
+- most sats operate on 435 or 437MHz. Literally hundreds. Go to [satnogs db](https://db.satnogs.org/transmitters#spectrum) and scroll to 435MHz.
 
 ## [L-Band](https://en.wikipedia.org/wiki/L_band) (1698-1708MHz)
 - technically 1000-2000MHz, but in practice most sats of interest are around the 1700MHz range.
