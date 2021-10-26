@@ -36,6 +36,13 @@ This page serves as a scratchpad for notes about frequencies.
 
 - [PHASE 3D (AO-40)](https://db.satnogs.org/satellite/26609/) - 10,4GHz, 24GHz
 
+
+## Ku band (10-18GHz, sometimes 12-18GHz)
+
+- many direct broadcast sats (SatTV)
+- ISS
+- Starlink
+
 ## Objects of special interest
 
 - [ISS](https://db.satnogs.org/satellite/25544/)
