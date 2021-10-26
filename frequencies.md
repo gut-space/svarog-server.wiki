@@ -4,13 +4,21 @@ This page serves as a scratchpad for notes about frequencies.
 - [sheet on google docs with selected sats](https://docs.google.com/spreadsheets/d/17BL5PEo0wWX8x-02I8Jhugr450GjDbdKr5YYK-m711o/edit?usp=sharing)
 
 ## VHF (mainly 137-145MHz)
-- most reviewed satellites I saw so far transmit around 137MHz (e.g. [NOAA-15](https://db.satnogs.org/satellite/25338/), but some (e.g. [TECHSAT 1B](https://db.satnogs.org/satellite/25397/) use 145MHz for uplink). For the time being we won't get any transmission capability, so it's not a problem. [ISS](https://db.satnogs.org/satellite/25544/) uses tons of diffferent frequencies between 120MHz and 145MHz.
+
+- Many antenna types: V dipole, crossed-dipole, QFH, Eggbeater, Yagi, X-Quad (double yagi)
+- [NOAA-15](https://db.satnogs.org/satellite/25338/), NOAA-18 and NOAA-19
+- METEOR M2-2
+- [ISS](https://db.satnogs.org/satellite/25544/) uses tons of different frequencies between 120 and 145MHz.
+- ACARS (airplane transmissions, 135MHz)
 
 ## UHF (mainly 435-438MHz)
 
+- Antennas: Helix, Yagi or X-Quad
 - most sats operate on 435 or 437MHz. Literally hundreds. Go to [satnogs db](https://db.satnogs.org/transmitters#spectrum) and scroll to 435MHz.
 
 ## [L-Band](https://en.wikipedia.org/wiki/L_band) (1698-1708MHz)
+
+- Antennas: Helix, or parabolic (solid or grid)
 - technically 1000-2000MHz, but in practice most sats of interest are around the 1700MHz range.
 - GNSS (GPS, Galileo, GLONASS, BeiDou) sats
 - Iridium phones (1616, 1626MHz)
@@ -19,9 +27,13 @@ This page serves as a scratchpad for notes about frequencies.
 - AHRPT (FENGYUN 3C, METOP-A, METOP-B, METOP-C, METEOR M-2-2, FENGYUN 3A, FENGYUN 3B) (1698-1708MHz)
 - Electro-L3, ANGELS (1698-1708MHz)
 
+## S-Band (2-4GHz)
+
+- Antennas: helix or parabolic
+- [ORSTED](https://db.satnogs.org/satellite/25635/): 2114, 2215MHz.
+
 ## Higher
 
-- [ORSTED](https://db.satnogs.org/satellite/25635/): 2114, 2215MHz.
 - [PHASE 3D (AO-40)](https://db.satnogs.org/satellite/26609/) - 10,4GHz, 24GHz
 
 ## Objects of special interest
