@@ -26,9 +26,13 @@ _MSPS_ stands for Mega Samples Per Second and determines how wide or narrow the 
 ## AirSpy Mini
 
 - Pro: much wider bandwidth, 12 bits ADC, much more stable clock
-- Con:
+- Con: none, really :)
 
 ## AirSpy R2
+
+- Pro: much wider bandwidth, 12 bits ADC, much more stable clock
+- Pro: extra input for external clock (useful to sync multiple SDRs)
+- Con: more expensive, bigger
 
 ## LimeSDR / LimeSDR Mini
 
