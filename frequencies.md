@@ -31,7 +31,7 @@ This page serves as a scratchpad for notes about frequencies.
 - AHRPT (FENGYUN 3C, METOP-A, METOP-B, METOP-C, METEOR M-2-2, FENGYUN 3A, FENGYUN 3B) (1698-1708MHz)
 - Electro-L3, ANGELS (1698-1708MHz)
 
-## S-Band (2-4GHz)
+## [S-Band](https://en.wikipedia.org/wiki/S_band) (2-4GHz)
 
 - Antennas: helix or parabolic
 - [ISS](https://db.satnogs.org/satellite/25544#transmitters) 2265MHz
