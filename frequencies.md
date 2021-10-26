@@ -10,7 +10,7 @@ This page serves as a scratchpad for notes about frequencies.
 
 - most operate on 435 or 437MHz
 
-## L-Band (1698-1708MHz)
+## [L-Band](https://en.wikipedia.org/wiki/L_band) (1698-1708MHz)
 - HRPT (NOAA9, NOAA 15, NOAA 18, NOAA 19, METEOR M-2)
 - AHRPT (FENGYUN 3C, METOP-A, METOP-B, METOP-C, METEOR M-2-2, FENGYUN 3A, FENGYUN 3B, 
 - Electro-L3, ANGELS
