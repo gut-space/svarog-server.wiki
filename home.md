@@ -12,6 +12,7 @@
 - [Directional antenna (v3)](https://github.com/gut-space/svarog/wiki/directional-antenna) - a project for a new antenna, kicked off in Feb. 2021
 - [SPX-02 rotor by RF hamdesign (SPID)](spx-02-rotor) - details related to setting up rotor under Linux
 - [Nooelec SAW+ NOAA](nooelec-saw-noaa-lna) - Band-pass filter + LNA (Low-Noise Aplifier), made by Nooelec, tuned for NOAA (137MHz) reception
+- Notes about various [SDR selection](choosing-sdr) options
 
 ## Software
 
