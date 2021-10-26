@@ -10,11 +10,13 @@ This page serves as a scratchpad for notes about frequencies.
 - METEOR M2-2
 - [ISS](https://db.satnogs.org/satellite/25544/) uses tons of different frequencies between 120 and 145MHz.
 - ACARS (airplane transmissions, 135MHz)
+- [Światowid](https://db.satnogs.org/satellite/44426/) 145MHz
 
 ## UHF (mainly 435-438MHz)
 
 - Antennas: Helix, Yagi or X-Quad
 - most sats operate on 435 or 437MHz. Literally hundreds. Go to [satnogs db](https://db.satnogs.org/transmitters#spectrum) and scroll to 435MHz.
+- [KRAKSAT](https://db.satnogs.org/satellite/44427/) 435MHz [Broken]
 
 ## [L-Band](https://en.wikipedia.org/wiki/L_band) (mainly 1698-1708MHz)
 
@@ -40,12 +42,10 @@ This page serves as a scratchpad for notes about frequencies.
 ## Ku band (10-18GHz, sometimes 12-18GHz)
 
 - many direct broadcast sats (SatTV)
-- ISS
+- [ISS](https://db.satnogs.org/satellite/25544/)
 - Starlink
 
 ## Objects of special interest
 
-- [ISS](https://db.satnogs.org/satellite/25544/)
 - [BRITE-PL LEM](https://db.satnogs.org/satellite/39431/), no known transmitters yet
-- [KRAKSAT](https://db.satnogs.org/satellite/44427/) 435MHz [Broken]
-- [Światowid](https://db.satnogs.org/satellite/44426/) 145MHz
+
