@@ -118,7 +118,7 @@ Device Status:     0x0000
 
 Now, you need to find out the device that corresponds to the serial port used to communicate with your controller. This is a bit specific to your computer, so here are general tips.
 
-1. if you have few USB devices, connected, this likely be `/dev/ttyUSB0`. If you have more, try `ls -l /dev/ttyUSB*`\
+1. if you have few USB devices, connected, this likely be `/dev/ttyUSB0`. If you have more, try `ls -l /dev/ttyUSB*`
 2. use this command (as root): `dmesg | grep tty`. These are kernel messages related to serial ports. Try unplugging and plugging the cable again. The kernel should print more messages about it.
 
 In my case it was `/dev/ttyUSB0`. To communicate with the controller, you can use `rotctl`, which can run interactively or in batch mode. Later on, you will likely start using `rotctld`, which is a daemon version of `rotctl` that lets you do fancy stuff, such as remotely controlling it over TCP.
@@ -135,3 +135,5 @@ $ rotctl -m 901  -r /dev/ttyUSB0 p
 6.000000
 48.000000
 ```
+
+For rotator commands, see `man rotctl`.
